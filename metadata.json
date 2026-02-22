@@ -1,0 +1,5 @@
+{
+  "name": "CodeTutorBot",
+  "description": "A friendly Hinglish programming tutor for Indian college students teaching Java, Python, SQL, and more.",
+  "requestFramePermissions": []
+}
